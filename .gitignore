@@ -1,0 +1,7 @@
+node_modules/
+client/dist/
+data/*.db
+data/*.db-*
+data/*.db-journal
+.DS_Store
+*.log
